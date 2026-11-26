@@ -6,7 +6,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>videos-cursos-inema — Cursos INEMA viram vídeos narrados e animados</title>
-<meta content="Motor que transforma um curso INEMA em uma série de vídeos narrados e animados (HTML→MP4 via HyperFrames), dark premium âmbar, com narração local e CTA INEMA.CLUB." name="description"/>
+<meta content="Motor que transforma um curso INEMA em uma série de vídeos narrados e animados (HTML→MP4 via HyperFrames), dark premium âmbar, com narraçêo local e CTA INEMA.CLUB." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
@@ -116,7 +116,7 @@
 <div>
 <span class="chip">Motor de vídeo · HTML → MP4 · INEMA</span>
 <h1>Um curso INEMA vira uma <span class="amb">série de vídeos</span> narrados e animados.</h1>
-<p class="lead">Aponte pro site do curso e gere vídeos em três níveis — visão geral, trilhas e aulas profundas por módulo — no padrão dark premium âmbar, com narração local e CTA pra INEMA.CLUB.</p>
+<p class="lead">Aponte pro site do curso e gere vídeos em três níveis — visêo geral, trilhas e aulas profundas por módulo — no padrêo dark premium âmbar, com narraçêo local e CTA pra INEMA.CLUB.</p>
 <div class="cta">
 <a class="btn" href="#guia">Começar o guia</a>
 <a class="btn ghost" href="https://github.com/inematds/videos-cursos-inema" rel="noopener" target="_blank">Ver no GitHub</a>
@@ -129,7 +129,7 @@
 <div class="eyebrow">● MÓDULO 1 · TÓPICO 3</div>
 <div class="big">O que é um <span class="amb">LLM</span></div>
 <div class="rule"></div>
-<p class="mut" style="margin:0 0 18px">cena <code>illus</code> · narração inemavox · legenda no rodapé</p>
+<p class="mut" style="margin:0 0 18px">cena <code>illus</code> · narraçêo inemavox · legenda no rodapé</p>
 <div class="eyebrow" style="color:var(--mut)">CONTINUA EM</div>
 <div class="cta-brand">INEMA<span class="b2">.CLUB</span></div>
 <div class="prog"><i></i></div>
@@ -143,16 +143,16 @@
 <h2>Três níveis de vídeo a partir do mesmo curso</h2>
 <p class="sub">O motor (<code>engine.mjs</code>) já traz o estilo, as animações e os tipos de cena. No dia a dia você só escreve os <em>specs</em> de cada vídeo — o resto é pipeline.</p>
 <div class="grid g3">
-<div class="card"><span class="t">PARTE 1</span><h3>🎯 Landing</h3><p>Um vídeo de visão geral — a landing do curso e as trilhas (o que é, números, as N trilhas). ~45–60s, voz rachel.</p></div>
+<div class="card"><span class="t">PARTE 1</span><h3>🎯 Landing</h3><p>Um vídeo de visêo geral — a landing do curso e as trilhas (o que é, números, as N trilhas). ~45–60s, voz rachel.</p></div>
 <div class="card"><span class="t">PARTE 2</span><h3>🗺️ Trilhas</h3><p>Um vídeo por trilha mostrando módulos e tópicos; opcional uma intro por módulo. Nível trailer/roadmap. ~30–90s, voz rachel.</p></div>
 <div class="card"><span class="t">PARTE 3</span><h3>📚 Conteúdo completo</h3><p>Uma aula profunda <strong>por módulo</strong> (percorre os ~6 tópicos), bem ilustrada com SVG. ~3–4 min, voz bella.</p></div>
 </div>
-<p class="sub" style="margin-top:22px">⚠️ A aula profunda é <strong>por módulo, não por tópico</strong>: 6 trilhas × 6 módulos = 36 vídeos profundos, não 216.</p>
+<p class="sub" style="margin-top:22px">⚠️ A aula profunda é <strong>por módulo, nêo por tópico</strong>: 6 trilhas × 6 módulos = 36 vídeos profundos, nêo 216.</p>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
 <h2>Pipeline determinístico, com o timing vindo do áudio</h2>
-<p class="sub">A narração é gerada primeiro; o <code>build.mjs</code> lê a duração <strong>real</strong> de cada WAV e sincroniza animação e legenda. Trocar a voz é trocar só a etapa de TTS — o resto fica idêntico.</p>
+<p class="sub">A narraçêo é gerada primeiro; o <code>build.mjs</code> lê a duraçêo <strong>real</strong> de cada WAV e sincroniza animaçêo e legenda. Trocar a voz é trocar só a etapa de TTS — o resto fica idêntico.</p>
 <div class="flow">
 <span>Extrai o curso</span><span class="arr">→</span>
 <span>Escreve specs</span><span class="arr">→</span>
@@ -163,8 +163,8 @@
 <span>render → MP4</span>
 </div>
 <div class="grid g3" style="margin-top:26px">
-<div class="card"><h3>🎙️ Voz local</h3><p>Narração por voz clonada (inemavox / Chatterbox-VC) rodando em 127.0.0.1. Não gasta nada e pronuncia bem termos em inglês no meio do PT-BR.</p></div>
-<div class="card"><h3>🎞️ HyperFrames</h3><p>O HTML gerado é uma composição HyperFrames com timeline GSAP pausada — renderizada pra MP4 em 16:9 ou 9:16.</p></div>
+<div class="card"><h3>🎙️ Voz local</h3><p>Narraçêo por voz clonada (inemavox / Chatterbox-VC) rodando em 127.0.0.1. Nêo gasta nada e pronuncia bem termos em inglês no meio do PT-BR.</p></div>
+<div class="card"><h3>🎞️ HyperFrames</h3><p>O HTML gerado é uma composiçêo HyperFrames com timeline GSAP pausada — renderizada pra MP4 em 16:9 ou 9:16.</p></div>
 <div class="card"><h3>🧱 Tipos de cena</h3><p>title · topic · lead · bullets · cards · steps · term · compare · illus (SVG) · cta. A última é sempre o CTA do INEMA.CLUB.</p></div>
 </div>
 <div class="card" style="margin-top:18px"><h3>🧩 Dirigido por skill (Claude Code)</h3><p>O repo inclui a skill instalável <code>videos-cursos-inema</code> em <code>skills/videos-cursos-inema/</code> — ela ensina o agente a extrair o curso, escrever os specs e rodar o pipeline. Copie para <code>~/.claude/skills/</code> e invoque com <code>/videos-cursos-inema</code>.</p></div>
@@ -176,7 +176,7 @@
 <div class="grid g3">
 <div class="card"><h3>Node + FFmpeg</h3><p>Node 18+ (fetch nativo, ESM) e FFmpeg com <code>ffmpeg</code>/<code>ffprobe</code> no PATH.</p><pre><span class="c"># confira</span>
 <span class="k">node -v &amp;&amp; ffprobe -version</span></pre></div>
-<div class="card"><h3>HyperFrames</h3><p>CLI via npx (versão fixa no package.json). Cheque o ambiente.</p><pre><span class="c"># diagnóstico</span>
+<div class="card"><h3>HyperFrames</h3><p>CLI via npx (versêo fixa no package.json). Cheque o ambiente.</p><pre><span class="c"># diagnóstico</span>
 <span class="k">npx hyperframes doctor</span></pre></div>
 <div class="card"><h3>Voz + fontes</h3><p>Daemon inemavox no ar e fontes locais geradas uma vez.</p><pre><span class="c"># voz</span>
 <span class="k">curl 127.0.0.1:7860/health</span>
@@ -199,19 +199,19 @@
 <pre><span class="k">node write-txt.mjs &lt;id&gt;</span>  <span class="c"># -&gt; assets/txt/&lt;id&gt;-sN.txt</span></pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
-<h3>Gere a narração</h3>
+<h3>Gere a narraçêo</h3>
 <p>Chama o daemon de voz e salva os WAVs. Use <code>bella</code> (default) ou <code>rachel</code> para as Partes 1–2.</p>
 <pre><span class="k">node tts-inemavox.mjs &lt;id&gt; bella</span>  <span class="c"># -&gt; assets/audio/&lt;id&gt;-sN.wav</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
-<h3>Monte a composição</h3>
-<p>Lê a duração real dos WAVs e escreve o <code>index.html</code>. Sem flag = 16:9; <code>--vertical</code> = 9:16.</p>
+<h3>Monte a composiçêo</h3>
+<p>Lê a duraçêo real dos WAVs e escreve o <code>index.html</code>. Sem flag = 16:9; <code>--vertical</code> = 9:16.</p>
 <pre><span class="k">node build.mjs &lt;id&gt;</span>             <span class="c"># 16:9</span>
 <span class="k">node build.mjs &lt;id&gt; --vertical</span>  <span class="c"># 9:16 (Shorts/Reels)</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Valide e renderize</h3>
-<p>Lint tem que dar 0 erros. Confira 1 frame por cena antes do render final — renders são longos, rode em background.</p>
+<p>Lint tem que dar 0 erros. Confira 1 frame por cena antes do render final — renders sêo longos, rode em background.</p>
 <pre><span class="k">npx hyperframes lint</span>
 <span class="k">npx hyperframes render --quality high --output renders/&lt;id&gt;.mp4</span></pre>
 </div></div>
@@ -222,7 +222,7 @@
 <p class="sub">Os defaults cobrem o caso comum; cada eixo é trocável sem mexer no resto do pipeline.</p>
 <div class="phase"><div class="tag">Voz</div><div class="d"><strong>inemavox (local, clonada) — default</strong><span>bella (default) e rachel. Alternativas: Kokoro (local, grátis: pf_dora/pm_alex) e ElevenLabs (cloud, precisa key — documentado em references/vozes.md).</span></div></div>
 <div class="phase"><div class="tag">Formato</div><div class="d"><strong>16:9 (default) · 9:16 · ambos</strong><span>Flag do build.mjs. Para ambos, gere os dois e renderize para arquivos separados (&lt;id&gt;-16x9.mp4 / &lt;id&gt;-9x16.mp4).</span></div></div>
-<div class="phase"><div class="tag">Estilo</div><div class="d"><strong>Dark premium âmbar INEMA</strong><span>bg #0D1321, accent âmbar #FFC300, fontes locais Sora/Inter/JetBrains. Glow, ghost text, grid, grão e barra de progresso já no engine.mjs.</span></div></div>
+<div class="phase"><div class="tag">Estilo</div><div class="d"><strong>Dark premium âmbar INEMA</strong><span>bg #0D1321, accent âmbar #FFC300, fontes locais Sora/Inter/JetBrains. Glow, ghost text, grid, grêo e barra de progresso já no engine.mjs.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
