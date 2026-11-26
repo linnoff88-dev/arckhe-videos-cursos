@@ -1,5 +1,5 @@
-// node tts-inemavox.mjs <id> [voice]
-// Gera assets/audio/<id>-sN.wav usando o daemon inemavox/Chatterbox-VC (timesmkt3).
+// node tts-ARCKHÉvox.mjs <id> [voice]
+// Gera assets/audio/<id>-sN.wav usando o daemon ARCKHÉvox/Chatterbox-VC (timesmkt3).
 //   POST http://127.0.0.1:7860/tts/vc  { text, voice, lang:"pt", bitrate:"128k" } -> mp3
 // Depois converte mp3 -> wav com ffmpeg. Lê os textos de assets/txt/<id>-sN.txt.
 import { readFileSync, writeFileSync, existsSync, mkdtempSync } from "node:fs";
@@ -10,7 +10,7 @@ import { VIDEOS as V1 } from "./specs.mjs";
 import { VIDEOS as V2 } from "./specs-deep.mjs";
 const VIDEOS = { ...V1, ...V2 };
 
-const DAEMON = process.env.INEMAVOX_TTS_URL || "http://127.0.0.1:7860";
+const DAEMON = process.env.ARCKHÉVOX_TTS_URL || "http://127.0.0.1:7860";
 const id = process.argv[2];
 const voice = process.argv[3] || "rachel";
 const v = VIDEOS[id];
@@ -44,4 +44,4 @@ for (let i = 1; i <= n; i++) {
   if (!ok) throw new Error(`s${i} falhou após 3 tentativas`);
   process.stdout.write(`  s${i} ✓`);
 }
-console.log(`\n${id}: ${n} WAVs gerados (voz ${voice}, inemavox)`);
+console.log(`\n${id}: ${n} WAVs gerados (voz ${voice}, ARCKHÉvox)`);

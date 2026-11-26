@@ -1,5 +1,5 @@
 // ============================================================================
-// FEP video engine — motor reutilizável de cenas (dark premium INEMA).
+// FEP video engine — motor reutilizável de cenas (dark premium ARCKHÉ).
 // Tipos de cena: title · lead · cards · bullets · steps · term · cta
 // renderHTML(spec, durations, vertical) -> string HTML
 // ============================================================================
@@ -81,9 +81,9 @@ function rIllus(s) {
 function rCta() {
   return `
     <div class="cta-eyebrow anim">CONTINUA EM</div>
-    <div class="cta-brand" id="cta-brand"><span class="b1">INEMA</span><span class="bdotsep">.</span><span class="b2">CLUB</span></div>
+    <div class="cta-brand" id="cta-brand"><span class="b1">ARCKHÉ</span><span class="bdotsep">.</span><span class="b2">CLUB</span></div>
     <div class="rule center anim"></div>
-    <div class="cta-url mono anim"><span class="cta-globe">🌐</span>inema.club</div>
+    <div class="cta-url mono anim"><span class="cta-globe">🌐</span>ARCKHÉ AI</div>
     <div class="reg tl anim"></div><div class="reg br anim"></div>`;
 }
 const RENDER = { title: rTitle, lead: rLead, cards: rCards, bullets: rBullets, steps: rSteps, term: rTerm, topic: rTopic, compare: rCompare, illus: rIllus, cta: rCta };

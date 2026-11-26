@@ -242,8 +242,8 @@ export const V = {
       // 11 — cta
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.",
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club.",
       },
 
     ],
@@ -372,8 +372,8 @@ export const V = {
       // 10 — cta
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.",
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club.",
       },
 
     ],

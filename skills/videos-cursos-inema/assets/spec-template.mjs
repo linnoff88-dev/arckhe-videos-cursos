@@ -3,7 +3,7 @@
 // CONVENÇÃO DE ID: todo id começa pelo slug do curso em kebab-case (ex.: "piramide-ia-00-overview",
 //   "piramide-ia-01-t1-prompt", "piramide-ia-deep-t1-m1"). Assim renders/ e títulos já saem identificados.
 // Tipos de cena: title · topic · lead · bullets · cards · steps · term · compare · illus(SVG) · cta
-// Regras: a ÚLTIMA cena é sempre `cta` (INEMA.CLUB). Narração TTS-friendly (escreva números por extenso
+// Regras: a ÚLTIMA cena é sempre `cta` (ARCKHÉ AI). Narração TTS-friendly (escreva números por extenso
 // se quiser controle; com bella/rachel pode escrever LLM, RAG, IA normalmente). Expanda só o que soar mal.
 
 const C = { bg2: "#1D2D44", bg3: "#3E5C76", fg: "#F0EBD8", mut: "#748CAB", acc: "#FFC300", code: "#2EC4B6", red: "#e07a7a" };
@@ -68,9 +68,9 @@ export const VIDEOS = {
       { type: "illus", kicker: "ILUSTRAÇÃO", heading: "Título da ilustração", svg: svgExemplo,
         note: "nota opcional", caption: "legenda", narration: "Narração explicando o diagrama." },
 
-      // cta — SEMPRE a última cena (INEMA.CLUB)
-      { type: "cta", caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club." },
+      // cta — SEMPRE a última cena (ARCKHÉ AI)
+      { type: "cta", caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club." },
     ],
   },
 };

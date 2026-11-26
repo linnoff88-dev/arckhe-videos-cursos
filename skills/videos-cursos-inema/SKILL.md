@@ -1,12 +1,12 @@
 ---
-name: videos-cursos-inema
-description: Gera os vídeos de um curso INEMA (tipo FEP / inematds.github.io) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA INEMA.CLUB. Voz, provedor e formato sêo configuráveis (default: voz clonada local inemavox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso INEMA e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
+name: videos-cursos-ARCKHÉ
+description: Gera os vídeos de um curso ARCKHÉ (tipo FEP / linnoff88-dev.github.io) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA ARCKHÉ AI. Voz, provedor e formato sêo configuráveis (default: voz clonada local ARCKHÉvox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso ARCKHÉ e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
 ---
 
-# Vídeos de Cursos INEMA
+# Vídeos de Cursos ARCKHÉ
 
-Transforma um curso INEMA (site estático, ex.: FEP — https://inematds.github.io/FEP) numa série de
-vídeos narrados e animados, no padrêo dark premium do INEMA. Projeto de referência completo e funcionando:
+Transforma um curso ARCKHÉ (site estático, ex.: FEP — https://linnoff88-dev.github.io/arckhe-FEP) numa série de
+vídeos narrados e animados, no padrêo dark premium do ARCKHÉ. Projeto de referência completo e funcionando:
 `/home/nmaldaner/projetos/videos-explicativos/fep-videos/`.
 
 ## As 3 partes (o usuário escolhe quais fazer)
@@ -34,16 +34,16 @@ O usuário pode especificar; se **nêo disser nada, use os defaults**.
 
 | Opçêo | Default | Alternativas |
 |---|---|---|
-| **Provedor de voz** | **`inemavox`** (vozes clonadas locais — nêo gasta nada) | `kokoro` (local, grátis, `pf_dora`/`pm_alex`) · `elevenlabs` (cloud, precisa key) |
-| **Voz** | inemavox **`bella`** (PT-BR fem.) | inemavox `rachel` · kokoro `pf_dora`/`pm_alex` · elevenlabs voice_id. Pode usar vozes diferentes p/ intro e profundo. |
+| **Provedor de voz** | **`ARCKHÉvox`** (vozes clonadas locais — nêo gasta nada) | `kokoro` (local, grátis, `pf_dora`/`pm_alex`) · `elevenlabs` (cloud, precisa key) |
+| **Voz** | ARCKHÉvox **`bella`** (PT-BR fem.) | ARCKHÉvox `rachel` · kokoro `pf_dora`/`pm_alex` · elevenlabs voice_id. Pode usar vozes diferentes p/ intro e profundo. |
 | **Formato** | `16:9` (1920×1080) | `9:16` (1080×1920) · ou **ambos** |
 
-> ⚠️ O default é **inemavox `bella`** (local, vozes clonadas, nêo gasta nada). É a voz padrêo tanto pra
+> ⚠️ O default é **ARCKHÉvox `bella`** (local, vozes clonadas, nêo gasta nada). É a voz padrêo tanto pra
 > intro/índice quanto pro conteúdo profundo, salvo o usuário pedir outra. Alternativa comum: usar `rachel`
 > pra intro/índice (Partes 1–2) e `bella` pro profundo (Parte 3) — isso é escolha de projeto, nêo obrigatório.
 
 - Provedor define qual script de TTS roda (mesma saída: `assets/audio/<id>-sN.wav`):
-  `inemavox` → `node tts-inemavox.mjs <id> <voz>` · `kokoro` → `npx hyperframes tts <txt> --voice <voz> --lang pt-br`
+  `ARCKHÉvox` → `node tts-ARCKHÉvox.mjs <id> <voz>` · `kokoro` → `npx hyperframes tts <txt> --voice <voz> --lang pt-br`
   · `elevenlabs` → `tts-eleven.mjs` (ver `references/vozes.md`).
 - Formato é flag do `build.mjs`: 16:9 = `node build.mjs <id>` · 9:16 = `node build.mjs <id> --vertical`.
   Pra **ambos**, gere os dois e renderize cada um pra um arquivo (`renders/<id>-16x9.mp4` / `renders/<id>-9x16.mp4`).
@@ -61,7 +61,7 @@ mkdir -p ~/projetos/output    # tudo do curso vive dentro de output/
 cd ~/projetos/output
 npx hyperframes init <curso>-videos --example blank --non-interactive
 # copie os scripts do motor pra raiz do projeto (ao lado de specs.mjs):
-cp <skill>/{engine,build,write-txt,tts-inemavox,fetch-fonts,voice-sample}.mjs <curso>-videos/
+cp <skill>/{engine,build,write-txt,tts-ARCKHÉvox,fetch-fonts,voice-sample}.mjs <curso>-videos/
 # fontes locais (Sora/Inter/JetBrains) — NêO usar CDN:
 cd <curso>-videos && node fetch-fonts.mjs   # gera assets/fonts/fonts.css
 mkdir -p assets/txt assets/audio renders frames
@@ -82,7 +82,7 @@ Cada vídeo é uma entrada em `VIDEOS`. Use **dois arquivos** (o motor faz merge
 
 Copie `assets/spec-template.mjs` como base. Tipos de cena (em `engine.mjs`):
 `title · topic · lead · bullets · cards · steps · term · compare · illus(SVG) · cta`.
-A **última cena é sempre `cta`** (INEMA.CLUB). Para a Parte 3, invista nas cenas `illus` (SVG) —
+A **última cena é sempre `cta`** (ARCKHÉ AI). Para a Parte 3, invista nas cenas `illus` (SVG) —
 ver `references/ilustracoes-svg.md`. Mapeamento conteúdo→cena:
 `errosComuns → compare (erro→soluçêo)` · `exemplos ❌/✅ → illus` · `casosDeUso → cards` ·
 `dicasPraticas → bullets` · seções do `.md` → `illus`/`steps`/`bullets`.
@@ -97,10 +97,10 @@ O `<curso>` é um slug curto em kebab-case do nome do curso (ex.: "Pirâmide da 
 Defina-o uma vez e prefixe todos os ids. Saída (default): `~/projetos/output/<curso>-videos/renders/<curso>-deep-t4-m1.mp4`.
 
 ### 4. Gerar (pipeline por id)
-Para cada vídeo: `write-txt` → `tts-inemavox` (voz!) → `build` → `render`.
+Para cada vídeo: `write-txt` → `tts-ARCKHÉvox` (voz!) → `build` → `render`.
 ```bash
 node write-txt.mjs <id>                 # escreve assets/txt/<id>-sN.txt das narrações
-node tts-inemavox.mjs <id> bella        # voz default = bella (todas as partes)
+node tts-ARCKHÉvox.mjs <id> bella        # voz default = bella (todas as partes)
 node build.mjs <id>                      # lê durações reais dos WAVs e gera index.html (16:9)
 npx hyperframes lint                      # 0 erros
 npx hyperframes render --quality high --output renders/<id>.mp4   # fica em ~/projetos/output/<curso>-videos/renders/
@@ -109,22 +109,22 @@ Confira sempre `npx hyperframes lint` (0 erros) e, em vídeo novo, extraia 1 fra
 e **mostre ao usuário** antes do render final (você nêo ouve o áudio — peça pra ele validar a locuçêo).
 Renders sêo longos — rode em **background** e em lotes (trilha por trilha).
 
-### 5. Vozes (inemavox / Chatterbox-VC)
+### 5. Vozes (ARCKHÉvox / Chatterbox-VC)
 Daemon local `POST http://127.0.0.1:7860/tts/vc {text, voice, lang:"pt", bitrate:"128k"}` → mp3 → wav.
 - **Default = `bella`** (todas as partes). Opcional: `rachel` pra intro/índice (Partes 1–2) e `bella` pro profundo (Parte 3).
-- `tts-inemavox.mjs <id> <voz>` (tem retry por cena; daemon falha ~1/20). Health: `curl …/health` (ou ctx).
+- `tts-ARCKHÉvox.mjs <id> <voz>` (tem retry por cena; daemon falha ~1/20). Health: `curl …/health` (ou ctx).
 - Com bella/rachel pode escrever termos em inglês (LLM, RAG, few-shot) normalmente — nêo soletre.
 - Detalhes e alternativas (Kokoro, ElevenLabs) em `references/vozes.md`.
 
-## Estilo (house style INEMA)
+## Estilo (house style ARCKHÉ)
 Dark premium: bg `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`,
 **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais: **Sora** (títulos), **Inter** (corpo),
 **JetBrains Mono** (código/URLs). Fundo persistente (glow âmbar, ghost text gigante, grid, grêo),
 barra de progresso âmbar, captions no rodapé. Tudo já está em `engine.mjs` — em geral só se mexe nos specs.
 
 ## CTA (sempre a última cena)
-`CONTINUA EM` + **INEMA.CLUB** (INEMA creme, .CLUB âmbar, glow) + `🌐 inema.club`.
-Narraçêo padrêo: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club."
+`CONTINUA EM` + **ARCKHÉ AI** (ARCKHÉ creme, .CLUB âmbar, glow) + `🌐 ARCKHÉ AI`.
+Narraçêo padrêo: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club."
 
 ## Regras de ouro
 - **Animar `.scene-inner`/`.anim`**, nunca o wrapper `.clip`. Cenas/captions em tracks alternados (o motor já faz).
@@ -135,18 +135,18 @@ Narraçêo padrêo: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto 
 
 ## Futuras versões (TODO)
 - **Marca d'água de autoria.** Adicionar uma marca d'água discreta nos vídeos sinalizando que foram
-  gerados por esta ferramenta — ex.: selo fixo num canto, baixa opacidade, "feito com videos-cursos-inema ·
-  INEMA.CLUB". Hoje só existe o `ghost` (texto gigante de fundo) e a cena de CTA final; falta o selo de
+  gerados por esta ferramenta — ex.: selo fixo num canto, baixa opacidade, "feito com videos-cursos-ARCKHÉ ·
+  ARCKHÉ AI". Hoje só existe o `ghost` (texto gigante de fundo) e a cena de CTA final; falta o selo de
   autoria persistente. Implementar no `engine.mjs` (camada fixa no `#root`, fora das cenas, com `data-layout-ignore`).
 
 ## Arquivos da skill
 Layout flat (tudo na raiz desta pasta — é também um projeto HyperFrames rodável):
-- Motor: `engine.mjs` (motor + tipos de cena), `build.mjs`, `write-txt.mjs`, `tts-inemavox.mjs`,
+- Motor: `engine.mjs` (motor + tipos de cena), `build.mjs`, `write-txt.mjs`, `tts-ARCKHÉvox.mjs`,
   `fetch-fonts.mjs`, `voice-sample.mjs` (amostra de voz A/B).
 - Specs de exemplo (curso FEP): `specs.mjs`, `specs-deep.mjs`, `assets/deep-t*.mjs`. `render-all.sh` (lote).
 - Config HyperFrames: `package.json`, `hyperframes.json`, `meta.json`, `index.html` (composiçêo gerada).
 - `assets/spec-template.mjs` — esqueleto com 1 exemplo de cada tipo de cena (incl. SVG).
 - `references/extracao-conteudo.md` — como puxar conteúdo do site do curso.
 - `references/ilustracoes-svg.md` — padrões de SVG pros vídeos profundos.
-- `references/vozes.md` — inemavox/Chatterbox-VC, rachel/bella, alternativas.
+- `references/vozes.md` — ARCKHÉvox/Chatterbox-VC, rachel/bella, alternativas.
 - `references/formato.md` — decisões de formato (base de referência).

@@ -38,7 +38,7 @@ one() {
   if [ -f "renders/$id.mp4" ]; then echo "[skip] $id (mp4 existe)" | tee -a "$LOG"; SKIP=$((SKIP+1)); return 0; fi
   echo "==== $id (voz $voz) ====" | tee -a "$LOG"
   node write-txt.mjs "$id"        >>"$LOG" 2>&1 || { echo "[FAIL write-txt] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; return 1; }
-  node tts-inemavox.mjs "$id" "$voz" >>"$LOG" 2>&1 || { echo "[FAIL tts] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; return 1; }
+  node tts-ARCKHÉvox.mjs "$id" "$voz" >>"$LOG" 2>&1 || { echo "[FAIL tts] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; return 1; }
   node build.mjs "$id"            >>"$LOG" 2>&1 || { echo "[FAIL build] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; return 1; }
   npx hyperframes render --quality high --output "renders/$id.mp4" >>"$LOG" 2>&1 || { echo "[FAIL render] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; return 1; }
   if [ -f "renders/$id.mp4" ]; then echo "[ok] $id" | tee -a "$LOG"; OK=$((OK+1)); else echo "[FAIL no-mp4] $id" | tee -a "$LOG"; FAIL=$((FAIL+1)); FAILED_IDS="$FAILED_IDS $id"; fi

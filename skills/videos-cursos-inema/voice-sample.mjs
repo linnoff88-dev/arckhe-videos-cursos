@@ -4,8 +4,8 @@ import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const DAEMON = process.env.INEMAVOX_TTS_URL || "http://127.0.0.1:7860";
-const TEXT = "No módulo dois você aprende o que é um LLM, o zero-shot e o few-shot prompting, o chain of thought, e o role prompting. Tudo no INEMA ponto CLUB.";
+const DAEMON = process.env.ARCKHÉVOX_TTS_URL || "http://127.0.0.1:7860";
+const TEXT = "No módulo dois você aprende o que é um LLM, o zero-shot e o few-shot prompting, o chain of thought, e o role prompting. Tudo no ARCKHÉ ponto CLUB.";
 const tmp = mkdtempSync(join(tmpdir(), "vs-"));
 const outDir = new URL("./voice-samples/", import.meta.url).pathname;
 mkdirSync(outDir, { recursive: true });

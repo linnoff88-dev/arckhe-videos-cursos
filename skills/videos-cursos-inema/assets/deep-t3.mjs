@@ -386,8 +386,8 @@ export const V = {
       // 10. CTA
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club."
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club."
       },
 
     ],
@@ -548,8 +548,8 @@ Dados sensiveis: anonimizados (checklist ok)`,
       // 12. CTA
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club."
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club."
       },
 
     ],

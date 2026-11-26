@@ -18,7 +18,7 @@ Etapas do pipeline: `write-txt → [TTS] → build → render`. Só `[TTS]` muda
 - **Limitaçêo conhecida:** pronuncia mal **termos em inglês** (LLM, few-shot, chain of thought, RAG).
   Por isso os specs hoje "soletram" siglas (`"L L M"`, `"I A"`). Gambiarra.
 
-## Opçêo 2 — inemavox / Chatterbox-VC (local, voz clonada) ✅ escolhido
+## Opçêo 2 — ARCKHÉvox / Chatterbox-VC (local, voz clonada) ✅ escolhido
 
 Daemon FastAPI local (pm2 `timesmkt3-tts-daemon`), pipeline Edge TTS (prosódia PT-BR nativa) →
 ChatterboxVC (transferência de timbre pra voz clonada). Pronuncia **inglês no meio do PT-BR bem**.
@@ -27,12 +27,12 @@ ChatterboxVC (transferência de timbre pra voz clonada). Pronuncia **inglês no 
 - **Body:** `{ "text": "...", "voice": "rachel"|"bella", "lang": "pt", "bitrate": "128k" }` → devolve **mp3**
 - **Vozes (voice-refs):** `rachel` (default) e `bella` — ambas femininas, ~24 kHz.
 - **Saúde:** `GET /health` · **Vozes:** `GET /voices` · refs em `timesmkt3/media/voice-refs/`.
-- **No nosso pipeline:** `fep-videos/tts-inemavox.mjs <id> [voice]` → chama o daemon, salva mp3,
+- **No nosso pipeline:** `fep-videos/tts-ARCKHÉvox.mjs <id> [voice]` → chama o daemon, salva mp3,
   converte pra WAV com ffmpeg em `assets/audio/<id>-sN.wav`.
 - **Cuidados (de `timesmkt3/doc/tts-daemon-notas.md`):** daemon precisa estar no ar (`pm2 status`);
   Edge TTS depende de rede Microsoft (sem key, sem SLA); ~1 em 20 clipes pode ter artefato
   (estalo/final comido) — vale um check de duraçêo/loudness e regerar; nêo sobrescrever `voice-refs/*.wav`.
-- **Com inemavox dá pra parar de soletrar** siglas nos specs (escrever `LLM`, `RAG`, `IA`, `few-shot`
+- **Com ARCKHÉvox dá pra parar de soletrar** siglas nos specs (escrever `LLM`, `RAG`, `IA`, `few-shot`
   normalmente).
 
 ## Opçêo 3 — ElevenLabs (cloud, voz mais natural / clonável) — futuro, precisa de key
@@ -49,5 +49,5 @@ ChatterboxVC (transferência de timbre pra voz clonada). Pronuncia **inglês no 
 ---
 
 ### Resumo
-Pra trocar a voz da série, muda só a etapa de TTS. **Decisêo atual: usar inemavox (Chatterbox-VC)**,
+Pra trocar a voz da série, muda só a etapa de TTS. **Decisêo atual: usar ARCKHÉvox (Chatterbox-VC)**,
 voz a definir entre `rachel` e `bella`. ElevenLabs fica documentado como opçêo futura (precisa key).

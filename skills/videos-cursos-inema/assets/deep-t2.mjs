@@ -1,5 +1,5 @@
 // Specs de vídeo profundo — Trilha 2 · Módulos 2.1 e 2.2
-// Pirâmide da IA — INEMA.CLUB
+// Pirâmide da IA — ARCKHÉ AI
 // IDs: piramide-ia-deep-t2-m1 · piramide-ia-deep-t2-m2
 
 const C = { bg2:"#1D2D44", bg3:"#3E5C76", fg:"#F0EBD8", mut:"#748CAB", acc:"#FFC300", code:"#2EC4B6", red:"#e07a7a" };
@@ -330,8 +330,8 @@ Você é [PAPEL]. Sua tarefa é [TAREFA]...`,
       },
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.",
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club.",
       },
     ],
   },
@@ -464,8 +464,8 @@ Cole ao fim de qualquer prompt. Exemplos:
       },
       {
         type: "cta",
-        caption: "Continue em inema.club",
-        narration: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.",
+        caption: "Continue em ARCKHÉ AI",
+        narration: "Isso é conteúdo do ARCKHÉ ponto CLUB. Acesse: ARCKHÉ ponto club.",
       },
     ],
   },
