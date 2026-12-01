@@ -1,11 +1,11 @@
 ---
 name: videos-cursos-ARCKHÉ
-description: Gera os vídeos de um curso ARCKHÉ (tipo FEP / linnoff88-dev.github.io) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA ARCKHÉ AI. Voz, provedor e formato sêo configuráveis (default: voz clonada local ARCKHÉvox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso ARCKHÉ e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
+description: Gera os vídeos de um curso ARCKHÉ (tipo FEP / https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA ARCKHÉ AI. Voz, provedor e formato sêo configuráveis (default: voz clonada local ARCKHÉvox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso ARCKHÉ e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
 ---
 
 # Vídeos de Cursos ARCKHÉ
 
-Transforma um curso ARCKHÉ (site estático, ex.: FEP — https://linnoff88-dev.github.io/arckhe-FEP) numa série de
+Transforma um curso ARCKHÉ (site estático, ex.: FEP — https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-FEP) numa série de
 vídeos narrados e animados, no padrêo dark premium do ARCKHÉ. Projeto de referência completo e funcionando:
 `/home/nmaldaner/projetos/videos-explicativos/fep-videos/`.
 

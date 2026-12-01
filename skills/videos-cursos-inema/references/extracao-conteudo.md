@@ -1,6 +1,6 @@
 # Extraçêo de conteúdo dos cursos ARCKHÉ (sites tipo FEP)
 
-Os cursos do ARCKHÉ (ex.: FEP — https://linnoff88-dev.github.io/arckhe-FEP) seguem um padrêo de site estático
+Os cursos do ARCKHÉ (ex.: FEP — https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-FEP) seguem um padrêo de site estático
 no GitHub Pages. O conteúdo está disponível em três visões; use a que servir.
 
 > ⚠️ O fetch direto via `curl`/`wget` é bloqueado pelo hook do context-mode. Use `ctx_execute`
@@ -13,7 +13,7 @@ A página de cada nível (`nivel-iniciante.html`, `nivel-tecnico.html`, `nivel-a
 
 ```js
 // dentro de ctx_execute (language: javascript)
-const t = await (await fetch("https://linnoff88-dev.github.io/arckhe-/nivel-iniciante.html")).text();
+const t = await (await fetch("https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/nivel-iniciante.html")).text();
 const cards = t.split('class="module-card').slice(1);     // cada module-card = 1 módulo
 for (const c of cards) {
   const mod = (c.match(/Módulo\s+\d+:\s*([^<]+)/) || [])[1]?.trim();
@@ -37,7 +37,7 @@ for (const c of cards) {
 ### a) `topicos-data.js` — campos estruturados (ouro pra SVG)
 
 ```js
-const js = await (await fetch("https://linnoff88-dev.github.io/arckhe-/topicos-data.js")).text();
+const js = await (await fetch("https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/topicos-data.js")).text();
 const data = eval(js + "\n; topicosData;");   // é `const topicosData = {...}` — capture no MESMO eval
 const d = data["llm-basics"];
 // campos: titulo, nivel, modulo, icon, introducao, conteudoArquivo, conteudoCompleto (markdown),
@@ -54,12 +54,12 @@ Campos mais úteis pra montar cenas profundas/SVG:
 
 ### b) Arquivos markdown completos (quando `conteudoCompleto` vier vazio)
 
-`conteudoArquivo` aponta pro `.md`: `https://linnoff88-dev.github.io/arckhe-/conteudo/modulo{N}-{id}.md`
+`conteudoArquivo` aponta pro `.md`: `https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/conteudo/modulo{N}-{id}.md`
 (ex.: `conteudo/modulo5-rag.md` ≈ 7,4 KB de aula real). É a fonte mais densa pros níveis avançados.
 
 ### c) Página "ver completo" por módulo
 
-`https://linnoff88-dev.github.io/arckhe-/conteudo/{nivel}/modulo{N}-completo.html` — junta todos os tópicos do
+`https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/conteudo/{nivel}/modulo{N}-completo.html` — junta todos os tópicos do
 módulo, formatado. Mesmo conteúdo das visões acima, só agrupado por módulo.
 
 ## 3. Receita pra montar 1 vídeo PROFUNDO de tópico

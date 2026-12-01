@@ -11,9 +11,9 @@ A trilha (overview) continua sendo só índice — está ok.
 
 ## 2. Fonte do conteúdo (mesma fonte, duas visões)
 
-- **Por módulo (página "ver completo"):** `https://linnoff88-dev.github.io/arckhe-/conteudo/{nivel}/modulo{N}-completo.html`
+- **Por módulo (página "ver completo"):** `https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/conteudo/{nivel}/modulo{N}-completo.html`
   (ex.: `conteudo/iniciante/modulo1-completo.html` — junta os 4 tópicos do M1).
-- **Por tópico (markdown):** `https://linnoff88-dev.github.io/arckhe-/conteudo/modulo{N}-{id}.md`
+- **Por tópico (markdown):** `https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/arckhe-/conteudo/modulo{N}-{id}.md`
   (ex.: `conteudo/modulo1-llm-basics.md`; `conteudo/modulo5-rag.md` ≈ 7,4 KB de aula real).
 - **Campos estruturados ricos** em `topicos-data.js` (capturar via `eval(js + "; topicosData;")`):
   `introducao`, `conteudoCompleto` (markdown), **`exemplos`** (com `semDecomposicao` ❌ / `comDecomposicao` ✅ / `resultado`), **`casosDeUso`** (`area`/`aplicacao`/`detalhes`), **`dicasPraticas`**, **`errosComuns`** (`erro`/`exemplo`/`solucao`), `recursosAdicionais`.
