@@ -1,8 +1,8 @@
-[![arckhe-videos-cursos-inema — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-cursos-inema/)
+[![arckhe-videos-cursos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-cursos/)
 
 # 🎬 videos-cursos-arckhe
 
-Skill + motor que transforma um **curso ARCKHÉ AI** (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/FEP)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do ARCKHÉ AI, com narração por voz clonada local e CTA pra **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-cursos-inema)**.
+Skill + motor que transforma um **curso ARCKHÉ AI** (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos/)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do ARCKHÉ AI, com narração por voz clonada local e CTA pra **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-cursos)**.
 
 > **Página / guia de uso:** https://linnoff88-dev.github.io/arckhe-videos-cursos-arckhe/videos-cursos-arckhe/
 
@@ -55,7 +55,7 @@ cp -r skills/videos-cursos-arckhe ~/.claude/skills/
 ```
 
 A skill ensina o agente a extrair o conteúdo do curso, escrever os specs e rodar o pipeline. Detalhes em
-[`skills/videos-cursos-arckhe/SKILL.md`](skills/videos-cursos-arckhe/SKILL.md).
+[`https://linnoff88-dev.github.io/arckhe-videos-cursos/`](https://linnoff88-dev.github.io/arckhe-videos-cursos/).
 
 ---
 
@@ -102,8 +102,8 @@ aula profunda (ver `references/ilustracoes-svg.md`). Copie `assets/spec-template
 
 ## Estilo (house style ARCKHÉ AI)
 
-Dark premium: fundo `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`, **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais **Sora** (títulos), **Inter** (corpo), **JetBrains Mono** (código). **CTA** (sempre a última cena): `CONTINUA EM` + **ARCKHÉ AI** + `🌐 https://linnoff88-dev.github.io/arckhe-videos-cursos-inema`.
+Dark premium: fundo `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`, **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais **Sora** (títulos), **Inter** (corpo), **JetBrains Mono** (código). **CTA** (sempre a última cena): `CONTINUA EM` + **ARCKHÉ AI** + `🌐 https://linnoff88-dev.github.io/arckhe-videos-cursos`.
 
 ---
 
-Feito para o ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-cursos-inema)**.
+Feito para o ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-cursos)**.
