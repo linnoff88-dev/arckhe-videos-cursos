@@ -18,7 +18,7 @@ A trilha (overview) continua sendo só índice — está ok.
 - **Campos estruturados ricos** em `topicos-data.js` (capturar via `eval(js + "; topicosData;")`):
   `introducao`, `conteudoCompleto` (markdown), **`exemplos`** (com `semDecomposicao` ❌ / `comDecomposicao` ✅ / `resultado`), **`casosDeUso`** (`area`/`aplicacao`/`detalhes`), **`dicasPraticas`**, **`errosComuns`** (`erro`/`exemplo`/`solucao`), `recursosAdicionais`.
 
-> Esses campos estruturados sêo ideais pra SVG (ex.: ❌ vs ✅, erro→soluçêo).
+> Esses campos estruturados são ideais pra SVG (ex.: ❌ vs ✅, erro→solução).
 > ⚠️ O agrupamento `nivel`/`modulo` do `topicos-data.js` NêO bate com a página — a **página** (`nivel-*.html`, module-cards / `topic-button`) é a verdade pra saber quais tópicos há em cada módulo.
 
 ## 3. Vozes (ARCKHÉvox / Chatterbox-VC)
@@ -39,4 +39,4 @@ Daemon local `POST http://127.0.0.1:7860/tts/vc` `{text, voice, lang:"pt", bitra
 
 ## 6. Pipeline
 
-`write-txt → tts-ARCKHÉvox <id> <voz> → build → render`. Convençêo de id dos profundos: `ini-m1-llm-basics`, `ini-m1-tokens`, … (1 spec por tópico).
+`write-txt → tts-ARCKHÉvox <id> <voz> → build → render`. Convenção de id dos profundos: `ini-m1-llm-basics`, `ini-m1-tokens`, … (1 spec por tópico).
