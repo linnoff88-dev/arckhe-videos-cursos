@@ -1,14 +1,14 @@
 # 🎬 videos-cursos-inema
 
-Skill + motor que transforma um **curso INEMA** (site estático, ex.: [FEP](https://inematds.github.io/FEP)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do INEMA, com narração por voz clonada local e CTA pra **[INEMA.CLUB](https://inema.club)**.
+Skill + motor que transforma um **curso ARCKHÉ AI** (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do ARCKHÉ AI, com narração por voz clonada local e CTA pra **[ARCKHÉ AI](https://arckhe)**.
 
-> **Página / guia de uso:** https://inematds.github.io/videos-cursos-inema/
+> **Página / guia de uso:** https://linnoff88-dev.github.io/arckhe-videos-cursos/
 
 ---
 
 ## O que ele faz
 
-Você aponta pra um curso INEMA e ele gera vídeos em **3 níveis selecionáveis**:
+Você aponta pra um curso ARCKHÉ AI e ele gera vídeos em **3 níveis selecionáveis**:
 
 | Parte | O que é | Duração | Voz |
 |-------|---------|---------|-----|
@@ -93,15 +93,15 @@ npx hyperframes render --quality high --output renders/<id>.mp4
 
 `title` · `topic` · `lead` · `bullets` · `cards` · `steps` · `term` · `compare` · `illus` (SVG) · `cta`
 
-A **última cena é sempre `cta`** (INEMA.CLUB). Na Parte 3, invista nas cenas `illus` (SVG) — é a alma da
+A **última cena é sempre `cta`** (ARCKHÉ AI). Na Parte 3, invista nas cenas `illus` (SVG) — é a alma da
 aula profunda (ver `references/ilustracoes-svg.md`). Copie `assets/spec-template.mjs` como base.
 
 ---
 
-## Estilo (house style INEMA)
+## Estilo (house style ARCKHÉ AI)
 
-Dark premium: fundo `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`, **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais **Sora** (títulos), **Inter** (corpo), **JetBrains Mono** (código). **CTA** (sempre a última cena): `CONTINUA EM` + **INEMA.CLUB** + `🌐 inema.club`.
+Dark premium: fundo `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`, **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais **Sora** (títulos), **Inter** (corpo), **JetBrains Mono** (código). **CTA** (sempre a última cena): `CONTINUA EM` + **ARCKHÉ AI** + `🌐 arckhe`.
 
 ---
 
-Feito para o ecossistema **[INEMA.CLUB](https://inema.club)**.
+Feito para o ecossistema **[ARCKHÉ AI](https://arckhe)**.

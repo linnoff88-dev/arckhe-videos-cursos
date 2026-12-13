@@ -11,9 +11,9 @@ A trilha (overview) continua sendo só índice — está ok.
 
 ## 2. Fonte do conteúdo (mesma fonte, duas visões)
 
-- **Por módulo (página "ver completo"):** `https://inematds.github.io/FEP/conteudo/{nivel}/modulo{N}-completo.html`
+- **Por módulo (página "ver completo"):** `https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP/conteudo/{nivel}/modulo{N}-completo.html`
   (ex.: `conteudo/iniciante/modulo1-completo.html` — junta os 4 tópicos do M1).
-- **Por tópico (markdown):** `https://inematds.github.io/FEP/conteudo/modulo{N}-{id}.md`
+- **Por tópico (markdown):** `https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP/conteudo/modulo{N}-{id}.md`
   (ex.: `conteudo/modulo1-llm-basics.md`; `conteudo/modulo5-rag.md` ≈ 7,4 KB de aula real).
 - **Campos estruturados ricos** em `topicos-data.js` (capturar via `eval(js + "; topicosData;")`):
   `introducao`, `conteudoCompleto` (markdown), **`exemplos`** (com `semDecomposicao` ❌ / `comDecomposicao` ✅ / `resultado`), **`casosDeUso`** (`area`/`aplicacao`/`detalhes`), **`dicasPraticas`**, **`errosComuns`** (`erro`/`exemplo`/`solucao`), `recursosAdicionais`.
@@ -29,7 +29,7 @@ Daemon local `POST http://127.0.0.1:7860/tts/vc` `{text, voice, lang:"pt", bitra
 
 ## 4. Visual
 
-- Estilo dark premium INEMA (`engine.mjs`). Ilustrar com **SVG** (diagramas/ilustrações próprios de cada conceito) + texto. Tipos de cena: title · topic · lead · bullets · cards · steps · term · compare · cta · **(novo) svg/illus**.
+- Estilo dark premium ARCKHÉ AI (`engine.mjs`). Ilustrar com **SVG** (diagramas/ilustrações próprios de cada conceito) + texto. Tipos de cena: title · topic · lead · bullets · cards · steps · term · compare · cta · **(novo) svg/illus**.
 
 ## 5. Granularidade e status
 

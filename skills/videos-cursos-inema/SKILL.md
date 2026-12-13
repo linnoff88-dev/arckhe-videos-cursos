@@ -1,12 +1,12 @@
 ---
 name: videos-cursos-inema
-description: Gera os vídeos de um curso INEMA (tipo FEP / inematds.github.io) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA INEMA.CLUB. Voz, provedor e formato são configuráveis (default: voz clonada local inemavox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso INEMA e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
+description: Gera os vídeos de um curso ARCKHÉ AI (tipo FEP / https://linnoff88-dev.github.io/arckhe-videos-cursos) a partir do site do curso, em 3 partes selecionáveis — (1) LANDING: vídeo geral da landing + trilhas; (2) TRILHAS: um vídeo por trilha com seus módulos e tópicos (explicativo/índice); (3) CONTEÚDO COMPLETO: um vídeo PROFUNDO por MÓDULO (aula completa do módulo cobrindo seus tópicos), ilustrado com SVG, a partir do conteúdo completo do módulo. Saída HTML→MP4 (HyperFrames), dark premium âmbar, CTA ARCKHÉ AI. Voz, provedor e formato são configuráveis (default: voz clonada local inemavox bella, 16:9; opcional kokoro grátis ou ElevenLabs; 9:16 disponível). Use SEMPRE que o usuário pedir "vídeos do curso", "vídeo do FEP", "vídeo das trilhas", "vídeo de cada módulo", "conteúdo completo em vídeo", "vídeo da landing do curso", ou der o link de um curso ARCKHÉ AI e quiser os vídeos. Aceita pedidos parciais: só a landing, só as trilhas, só o conteúdo completo, ou combinações.
 ---
 
-# Vídeos de Cursos INEMA
+# Vídeos de Cursos ARCKHÉ AI
 
-Transforma um curso INEMA (site estático, ex.: FEP — https://inematds.github.io/FEP) numa série de
-vídeos narrados e animados, no padrão dark premium do INEMA. Projeto de referência completo e funcionando:
+Transforma um curso ARCKHÉ AI (site estático, ex.: FEP — https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP) numa série de
+vídeos narrados e animados, no padrão dark premium do ARCKHÉ AI. Projeto de referência completo e funcionando:
 `/home/nmaldaner/projetos/videos-explicativos/fep-videos/`.
 
 ## As 3 partes (o usuário escolhe quais fazer)
@@ -82,7 +82,7 @@ Cada vídeo é uma entrada em `VIDEOS`. Use **dois arquivos** (o motor faz merge
 
 Copie `assets/spec-template.mjs` como base. Tipos de cena (em `engine.mjs`):
 `title · topic · lead · bullets · cards · steps · term · compare · illus(SVG) · cta`.
-A **última cena é sempre `cta`** (INEMA.CLUB). Para a Parte 3, invista nas cenas `illus` (SVG) —
+A **última cena é sempre `cta`** (ARCKHÉ AI). Para a Parte 3, invista nas cenas `illus` (SVG) —
 ver `references/ilustracoes-svg.md`. Mapeamento conteúdo→cena:
 `errosComuns → compare (erro→solução)` · `exemplos ❌/✅ → illus` · `casosDeUso → cards` ·
 `dicasPraticas → bullets` · seções do `.md` → `illus`/`steps`/`bullets`.
@@ -116,15 +116,15 @@ Daemon local `POST http://127.0.0.1:7860/tts/vc {text, voice, lang:"pt", bitrate
 - Com bella/rachel pode escrever termos em inglês (LLM, RAG, few-shot) normalmente — não soletre.
 - Detalhes e alternativas (Kokoro, ElevenLabs) em `references/vozes.md`.
 
-## Estilo (house style INEMA)
+## Estilo (house style ARCKHÉ AI)
 Dark premium: bg `#0D1321`, painel `#1D2D44`, borda `#3E5C76`, texto `#F0EBD8`, secundário `#748CAB`,
 **accent âmbar `#FFC300`**, código `#2EC4B6`. Fontes locais: **Sora** (títulos), **Inter** (corpo),
 **JetBrains Mono** (código/URLs). Fundo persistente (glow âmbar, ghost text gigante, grid, grão),
 barra de progresso âmbar, captions no rodapé. Tudo já está em `engine.mjs` — em geral só se mexe nos specs.
 
 ## CTA (sempre a última cena)
-`CONTINUA EM` + **INEMA.CLUB** (INEMA creme, .CLUB âmbar, glow) + `🌐 inema.club`.
-Narração padrão: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club."
+`CONTINUA EM` + **ARCKHÉ AI** (ARCKHÉ AI creme, .CLUB âmbar, glow) + `🌐 arckhe`.
+Narração padrão: "Isso é conteúdo do ARCKHÉ AI ponto CLUB. Acesse: arckhe ponto club."
 
 ## Regras de ouro
 - **Animar `.scene-inner`/`.anim`**, nunca o wrapper `.clip`. Cenas/captions em tracks alternados (o motor já faz).
@@ -136,7 +136,7 @@ Narração padrão: "Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto 
 ## Futuras versões (TODO)
 - **Marca d'água de autoria.** Adicionar uma marca d'água discreta nos vídeos sinalizando que foram
   gerados por esta ferramenta — ex.: selo fixo num canto, baixa opacidade, "feito com videos-cursos-inema ·
-  INEMA.CLUB". Hoje só existe o `ghost` (texto gigante de fundo) e a cena de CTA final; falta o selo de
+  ARCKHÉ AI". Hoje só existe o `ghost` (texto gigante de fundo) e a cena de CTA final; falta o selo de
   autoria persistente. Implementar no `engine.mjs` (camada fixa no `#root`, fora das cenas, com `data-layout-ignore`).
 
 ## Arquivos da skill

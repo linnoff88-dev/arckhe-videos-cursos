@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🎬 videos-cursos-inema — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-videos-cursos/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>🎬 videos-cursos-inema</h1><p>Skill + motor que transforma um curso ARCKHÉ AI (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP)) numa série de vídeos narrados e animados — HTML → MP4 via [HyperFrames](https://hyp...</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-videos-cursos/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-videos-cursos/guia/">Guia</a></div>
+<div class="wrap">
+<h1>🎬 videos-cursos-inema</h1>
+<p>Skill + motor que transforma um <strong>curso ARCKHÉ AI</strong> (site estático, ex.: <a href="https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP">FEP</a>) numa <strong>série de vídeos narrados e animados</strong> — HTML → MP4 via <a href="https://hyperframes.heygen.com">HyperFrames</a>, no padrão visual <strong>dark premium âmbar</strong> do ARCKHÉ AI, com narração por voz clonada local e CTA pra <strong><a href="https://arckhe">ARCKHÉ AI</a></strong>.</p>
+<p>> <strong>Página / guia de uso:</strong> https://linnoff88-dev.github.io/arckhe-videos-cursos/</p>
+<p>---</p>
+<h2>O que ele faz</h2>
+<p>Você aponta pra um curso ARCKHÉ AI e ele gera vídeos em <strong>3 níveis selecionáveis</strong>:</p>
+<table>
+<tr><th>Parte</th><th>O que é</th><th>Duração</th><th>Voz</th></tr>
+<tr><th>**1 · Landing**</th><th>1 vídeo de visão geral (a landing + as trilhas: o que é, números, as N trilhas)</th><th>~45–60s</th><th>`rachel`</th></tr>
+<tr><th>**2 · Trilhas**</th><th>1 vídeo por trilha (módulos + tópicos de cada um); opcional 1 intro por módulo</th><th>~30–90s</th><th>`rachel`</th></tr>
+<tr><th>**3 · Conteúdo completo**</th><th>**1 vídeo profundo por MÓDULO** — aula completa que percorre os ~6 tópicos, bem ilustrada com SVG</th><th>~3–4 min</th><th>`bella`</th></tr>
+</table>
+<p>> ⚠️ A aula profunda é <strong>por módulo, não por tópico</strong>. Um curso com 6 trilhas × 6 módulos = <strong>36 vídeos</strong> profundos (não 216).</p>
+<h2>Por que assim</h2>
+<ul>
+<li><strong>Timing é fonte única.</strong> O <code>build.mjs</code> lê a duração <strong>real</strong> de cada WAV de narração → áudio, animação e legenda saem sempre sincronizados.</li>
+<li><strong>Trocar a voz = trocar só o TTS.</strong> Build, render, captions e CTA ficam idênticos.</li>
+<li><strong>Determinístico e local.</strong> Fontes locais (<code>@font-face</code>, sem CDN), narração local (inemavox), sem <code>Date.now()</code>/<code>Math.random()</code>/rede no render.</li>
+</ul>
+<p>---</p>
+<h2>Estrutura do repo</h2>
+<p>Este repo guarda <strong>a skill completa</strong> e a <strong>página-guia</strong> — nada mais:</p>
+<pre>
+README.md                       # este arquivo
+docs/index.html                 # landing + guia de uso (GitHub Pages)
+skills/videos-cursos-inema/     # A SKILL COMPLETA (instalável) + projeto rodável
+  ├─ SKILL.md                   # instruções da skill (Claude Code)
+  ├─ engine.mjs                 # motor: tipos de cena + renderHTML()
+  ├─ build.mjs · write-txt.mjs · tts-inemavox.mjs · fetch-fonts.mjs · voice-sample.mjs
+  ├─ specs.mjs · specs-deep.mjs · render-all.sh   # specs de exemplo (curso FEP)
+  ├─ package.json · hyperframes.json · meta.json · index.html   # config HyperFrames
+  ├─ assets/   (spec-template.mjs, fonts/, deep-t*.mjs, txt/, audio/)
+  └─ references/   (extração de conteúdo, ilustrações SVG, vozes, formato)
+</pre>
+<p>---</p>
+<h2>Instalar a skill (Claude Code)</h2>
+<pre>
+cp -r skills/videos-cursos-inema ~/.claude/skills/
+# reinicie a sessão do agente; depois invoque com /videos-cursos-inema
+</pre>
+<p>A skill ensina o agente a extrair o conteúdo do curso, escrever os specs e rodar o pipeline. Detalhes em</p>
+<p><a href="skills/videos-cursos-inema/SKILL.md"><code>skills/videos-cursos-inema/SKILL.md</code></a>.</p>
+<p>---</p>
+<h2>Como usar (pipeline por vídeo)</h2>
+<p>Tudo roda <strong>dentro de <code>skills/videos-cursos-inema/</code></strong>. Cada vídeo é uma entrada no objeto <code>VIDEOS</code></p>
+<p>(em <code>specs.mjs</code> para as Partes 1–2, <code>specs-deep.mjs</code> para a Parte 3). O id começa sempre pelo slug do</p>
+<p>curso (ex.: <code>fep-00-overview</code>, <code>fep-deep-t1-m1</code>).</p>
+<pre>
+cd skills/videos-cursos-inema
+
+# uma vez por projeto: fontes locais
+node fetch-fonts.mjs
+
+# por vídeo, na ordem:
+node write-txt.mjs &lt;id&gt;            # narrações do spec -&gt; assets/txt/&lt;id&gt;-sN.txt
+node tts-inemavox.mjs &lt;id&gt; bella   # gera os WAVs (voz bella; use rachel p/ Partes 1-2)
+node build.mjs &lt;id&gt;                # lê durações reais e escreve index.html (16:9)
+#   9:16 (Shorts/Reels):  node build.mjs &lt;id&gt; --vertical
+npx hyperframes lint               # tem que dar 0 erros
+npx hyperframes render --quality high --output renders/&lt;id&gt;.mp4
+</pre>
+<p>> <strong>Onde tudo mora — default <code>~/projetos/output/<curso>-videos/</code>.</strong> O projeto inteiro do curso (specs,</p>
+<p>> <code>assets/</code>, <code>frames/</code>, <code>index.html</code> e os MP4 em <code>renders/</code>) fica nessa pasta única dentro de <code>output/</code>,</p>
+<p>> salvo você definir outro lugar — cada curso todo num lugar só, fácil de achar.</p>
+<h3>Pré-requisitos</h3>
+<ul>
+<li><strong>Node.js 18+</strong> (fetch nativo, ESM) e <strong>FFmpeg</strong> (<code>ffmpeg</code> + <code>ffprobe</code>) no PATH.</li>
+<li><strong>HyperFrames CLI</strong> via <code>npx hyperframes@0.6.91 …</code> (fixado no <code>package.json</code>).</li>
+<li><strong>Daemon de voz inemavox / Chatterbox-VC</strong> em <code>http://127.0.0.1:7860</code> (vozes <code>bella</code> / <code>rachel</code>).</li>
+</ul>
+<p>Override com <code>INEMAVOX_TTS_URL</code>. Alternativas (Kokoro grátis, ElevenLabs) em <code>references/vozes.md</code>.</p>
+<h3>Tipos de cena (em `engine.mjs`)</h3>
+<p><code>title</code> · <code>topic</code> · <code>lead</code> · <code>bullets</code> · <code>cards</code> · <code>steps</code> · <code>term</code> · <code>compare</code> · <code>illus</code> (SVG) · <code>cta</code></p>
+<p>A <strong>última cena é sempre <code>cta</code></strong> (ARCKHÉ AI). Na Parte 3, invista nas cenas <code>illus</code> (SVG) — é a alma da</p>
+<p>aula profunda (ver <code>references/ilustracoes-svg.md</code>). Copie <code>assets/spec-template.mjs</code> como base.</p>
+<p>---</p>
+<h2>Estilo (house style ARCKHÉ AI)</h2>
+<p>Dark premium: fundo <code>#0D1321</code>, painel <code>#1D2D44</code>, borda <code>#3E5C76</code>, texto <code>#F0EBD8</code>, secundário <code>#748CAB</code>, <strong>accent âmbar <code>#FFC300</code></strong>, código <code>#2EC4B6</code>. Fontes locais <strong>Sora</strong> (títulos), <strong>Inter</strong> (corpo), <strong>JetBrains Mono</strong> (código). <strong>CTA</strong> (sempre a última cena): <code>CONTINUA EM</code> + <strong>ARCKHÉ AI</strong> + <code>🌐 arckhe</code>.</p>
+<p>---</p>
+<p>Feito para o ecossistema <strong><a href="https://arckhe">ARCKHÉ AI</a></strong>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-videos-cursos">arckhe-videos-cursos</a></div>
+</body>
+</html>
