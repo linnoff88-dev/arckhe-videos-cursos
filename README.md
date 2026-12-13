@@ -1,6 +1,8 @@
 # 🎬 videos-cursos-inema
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-cursos/)
 
-Skill + motor que transforma um **curso ARCKHÉ AI** (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos/FEP)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do ARCKHÉ AI, com narração por voz clonada local e CTA pra **[ARCKHÉ AI](https://arckhe)**.
+
+Skill + motor que transforma um **curso ARCKHÉ AI** (site estático, ex.: [FEP](https://linnoff88-dev.github.io/arckhe-videos-cursos/)) numa **série de vídeos narrados e animados** — HTML → MP4 via [HyperFrames](https://hyperframes.heygen.com), no padrão visual **dark premium âmbar** do ARCKHÉ AI, com narração por voz clonada local e CTA pra **[ARCKHÉ AI](https://arckhe)**.
 
 > **Página / guia de uso:** https://linnoff88-dev.github.io/arckhe-videos-cursos/
 
